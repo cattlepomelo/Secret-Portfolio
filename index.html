@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrejs | Programmer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>Andrejs<span class="logo-bracket">/&gt;</span>
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            
+            <!-- Mobile Burger Menu -->
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero section" id="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="hero-greeting">Hello, I'm</p>
+                    <h1 class="hero-name">Andrejs</h1>
+                    <h2 class="hero-title">Programmer</h2>
+                    <p class="hero-description">
+                        A passionate 2nd-year Web Development student at Ventspils Technical School, 
+                        crafting clean code and building modern web experiences.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="code-block">
+                        <div class="code-header">
+                            <span class="code-dot red"></span>
+                            <span class="code-dot yellow"></span>
+                            <span class="code-dot green"></span>
+                        </div>
+                        <pre><code><span class="code-keyword">const</span> <span class="code-variable">developer</span> = {
+  <span class="code-key">name</span>: <span class="code-string">"Andrejs"</span>,
+  <span class="code-key">role</span>: <span class="code-string">"Programmer"</span>,
+  <span class="code-key">location</span>: <span class="code-string">"Ventspils"</span>,
+  <span class="code-key">passion</span>: [<span class="code-string">"Web Dev"</span>, <span class="code-string">"Code"</span>]
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <span class="scroll-text">Scroll Down</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <div class="about-image-wrapper">
+                            <img src="image.jpg" alt="Andrejs" class="about-photo">
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <h3 class="about-subtitle">Who am I?</h3>
+                        <p>
+                            I'm a dedicated <strong>2nd-year student</strong> pursuing Web Development 
+                            at <strong>Ventspils Technical School</strong>. My journey into programming 
+                            started with curiosity and has evolved into a genuine passion for creating 
+                            functional and elegant web solutions.
+                        </p>
+                        <p>
+                            I enjoy tackling challenges, learning new technologies, and continuously 
+                            improving my skills. Whether it's building responsive interfaces or 
+                            developing backend functionality, I approach each project with enthusiasm 
+                            and attention to detail.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">2+</span>
+                                <span class="stat-label">Years Learning</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">4+</span>
+                                <span class="stat-label">Technologies</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">∞</span>
+                                <span class="stat-label">Curiosity</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <h2 class="section-title">My Projects</h2>
+                <p class="section-subtitle">Some things I've built</p>
+                
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-flag-checkered"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://www.youtube.com/shorts/OGx6XVI5bRI" class="project-link" aria-label="View Formula 1 Website">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/cattlepomelo/F1-site-clone" class="project-link" aria-label="View Source Code" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Formula 1 Website Clone</h3>
+                            <p class="project-description">
+                                A responsive replica of the official F1 website featuring race schedules, 
+                                driver standings, and team information with dynamic content loading.
+                            </p>
+                            <ul class="project-tech">
+                                <li><span class="tech-tag">HTML</span></li>
+                                <li><span class="tech-tag">CSS</span></li>
+                                <li><span class="tech-tag">JavaScript</span></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 2 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1" class="project-link" aria-label="View Telegram Bot" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://c.tenor.com/hJ3lU7KvcT0AAAAC/tenor.gif" class="project-link" aria-label="View Source Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Telegram Jokes Bot</h3>
+                            <p class="project-description">
+                                An interactive Telegram bot that delivers random jokes on command. 
+                                Features multiple categories, user preferences, and daily joke subscriptions.
+                            </p>
+                            <ul class="project-tech">
+                                <li><span class="tech-tag">JavaScript</span></li>
+                                <li><span class="tech-tag">Node.js</span></li>
+                                <li><span class="tech-tag">Telegram API</span></li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-subtitle">Tools I work with</p>
+                
+                <div class="skills-grid">
+                    <!-- HTML Skill -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h3 class="skill-name">HTML</h3>
+                        <p class="skill-description">Semantic markup, accessibility, SEO best practices</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="85"></div>
+                        </div>
+                    </div>
+
+                    <!-- CSS Skill -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h3 class="skill-name">CSS</h3>
+                        <p class="skill-description">Flexbox, Grid, animations, responsive design</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="80"></div>
+                        </div>
+                    </div>
+
+                    <!-- JavaScript Skill -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <h3 class="skill-name">JavaScript</h3>
+                        <p class="skill-description">ES6+, DOM manipulation, async programming</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="75"></div>
+                        </div>
+                    </div>
+
+                    <!-- PHP Skill -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-php"></i>
+                        </div>
+                        <h3 class="skill-name">PHP</h3>
+                        <p class="skill-description">Server-side logic, databases, forms handling</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="60"></div>
+                        </div>
+                    </div>
+
+                    <!-- Python Skill -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h3 class="skill-name">Python</h3>
+                        <p class="skill-description">Scripting, automation, data processing</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="70"></div>
+                        </div>
+                    </div>
+
+                    <!-- Java Skill -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-java"></i>
+                        </div>
+                        <h3 class="skill-name">Java</h3>
+                        <p class="skill-description">Object-oriented programming, applications</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="65"></div>
+                        </div>
+                    </div>
+
+                    <!-- Laravel Skill -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-laravel"></i>
+                        </div>
+                        <h3 class="skill-name">Laravel</h3>
+                        <p class="skill-description">PHP framework, MVC architecture, Eloquent</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="55"></div>
+                        </div>
+                    </div>
+
+                    <!-- MySQL Skill -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3 class="skill-name">MySQL</h3>
+                        <p class="skill-description">Database design, queries, optimization</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's work together</p>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3 class="contact-heading">Contact Information</h3>
+                        <p class="contact-text">
+                            I'm always open to discussing new projects, creative ideas, 
+                            or opportunities to be part of your visions.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-item-content">
+                                    <span class="contact-label">Email</span>
+                                    <a href="image2.png" class="contact-value">andrejs@example.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-item-content">
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Ventspils, Latvia</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="https://github.com/cattlepomelo" class="social-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://yt3.googleusercontent.com/ytc/AIdro_k303bnhqKVEAlOK_NkjPxj0YhcCq1q5FKhGny0Ce0duxI=s160-c-k-c0x00ffffff-no-rj" class="social-link" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://pbs.twimg.com/media/G3pBT_PXkAAyVDC.jpg" class="social-link" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Your Name</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="Dill Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Your Email</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="dill@doe.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Your Message</label>
+                            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Hello, I'd like to..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                &copy; 2026 Andrejs. Built with <span class="heart">❤</span> and lots of <span class="code-text">&lt;code&gt;</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
